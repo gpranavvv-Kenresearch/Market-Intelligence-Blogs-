@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gpranavvv-kenresearch.github.io/ken-research-blogs/sitemap.xml
+Sitemap: https://gpranavvv-kenresearch.github.io/Market-Intelligence-Blogs-/sitemap.xml

@@ -1,7 +1,7 @@
 title: Ken Research Insights
 description: Market research insights, forecasts and industry analysis from Ken Research.
 url: "https://gpranavvv-kenresearch.github.io"
-baseurl: "/ken-research-blogs"
+baseurl: "/Market-Intelligence-Blogs-"
 theme: minima
 markdown: kramdown
 permalink: /:title/
