@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gpranavvv-kenresearch.github.io/ken-research-blogs/sitemap.xml
